@@ -1,5 +1,5 @@
 
-Hidden Crypto Miner for Monero — CPU Mining**
+Hidden Crypto Miner for Monero — CPU Mining
 
 Runs on Linux and Windows x86-64, no library dependencies required.
 
