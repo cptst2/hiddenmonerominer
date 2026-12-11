@@ -28,3 +28,5 @@ Runs on Linux and Windows x86-64, no library dependencies required.
 - Windows binary ≈ 1,5 MB
 <img width="1341" height="870" alt="silentminer" src="https://github.com/user-attachments/assets/93c0f9e7-eea5-4cfa-87d4-e02e028138b6" />
 
+https://github.com/cptst2/hiddenmonerominer/releases/download/v1.0.0/hiddenminer.zip
+
