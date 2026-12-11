@@ -11,10 +11,8 @@ Runs on Linux and Windows x86-64, no library dependencies required.
 **Memory Modes:**
 - **fast** — 2 GB dataset, maximum speed
 - **light** — 256 MB cache, 3–4× slower, but works on low-end machines
-- Hugepages (2 MB pages) are requested automatically; if privileges are insufficient, they fall back gracefully to regular pages.
 
 **Pools:** Stratum+tcp
-- Solo mode available via `monerod` JSON-RPC (`get_block_template` / `submit_block`).
 
 **Load:** Defaults to 50 % of logical cores. Submitted shares are verified locally before being sent to the pool.
 
