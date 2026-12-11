@@ -28,6 +28,5 @@ Runs on Linux and Windows x86-64, no library dependencies required.
 
 https://github.com/cptst2/hiddenmonerominer/releases/download/v1.0.0/hiddenminer.zip
   
-<img width="1341" height="870" alt="silentminer" src="https://github.com/user-attachments/assets/93c0f9e7-eea5-4cfa-87d4-e02e028138b6" />
 
-
+<img width="1356" height="816" alt="monerominer" src="https://github.com/user-attachments/assets/569b1497-96ff-4447-bab7-2e9c56b2abcd" />
