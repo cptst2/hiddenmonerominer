@@ -22,8 +22,8 @@ Runs on Linux and Windows x86-64, no library dependencies required.
 
 **Auto-start** is built into the miner itself — no admin privileges required.
 
-- Linux binary ≈ 1 MB
-- Windows binary ≈ 1,5 MB
+- Linux binary ≈ 0,7 MB
+- Windows binary ≈ 1,4 MB
 
 
 https://github.com/cptst2/hiddenmonerominer/releases/download/v1.0.0/hiddenminer.zip
