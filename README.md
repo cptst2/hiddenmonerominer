@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="1200" alt="HiddenMoneroMiner" src="https://github.com/user-attachments/assets/569b1497-96ff-4447-bab7-2e9c56b2abcd" />
+  <img width="1200" alt="HiddenMoneroMiner" src="screenshot.png" />
 </p>
 
 # Hidden Monero Miner
