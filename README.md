@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="1000" alt="HiddenMoneroMiner" src="https://github.com/user-attachments/assets/569b1497-96ff-4447-bab7-2e9c56b2abcd" />
+  <img width="1200" alt="HiddenMoneroMiner" src="https://github.com/user-attachments/assets/569b1497-96ff-4447-bab7-2e9c56b2abcd" />
 </p>
 
 # Hidden Monero Miner
@@ -11,8 +11,8 @@ with no library dependencies.
 |---|---|
 | 🖥️ Platforms | Linux x86-64, Windows x86-64 |
 | 📦 Dependencies | none |
-| ⛏️ Protocol | Stratum+tcp |
-| 📏 Binary size | ≈ 1 MB (Linux), ≈ 1.5 MB (Windows) |
+| ⛏️ Protocol | Stratum+tcp (solo mode via `monerod` JSON-RPC) |
+| 📏 Binary size | ≈ 0.7 MB (Linux), ≈ 1.4 MB (Windows) |
 | 🚀 Latest release | [v1.0.0](https://github.com/cptst2/hiddenmonerominer/releases/download/v1.0.0/hiddenminer.zip) |
 
 ## ⬇️ Download
@@ -21,8 +21,8 @@ with no library dependencies.
 
 ## 🔨 Build your own miner with the Builder
 
-- **Windows:** `builder.exe`
-- **Linux:** `builder`
+- **Windows:** `rxminer-builder-win.exe`
+- **Linux:** `rxminer-builder-linux`
 
 1. Enter your Monero wallet address
 2. Select a pool from the list or specify a custom one
@@ -35,11 +35,15 @@ with no library dependencies.
 | `fast` | 2 GB | maximum | typical PCs |
 | `light` | 256 MB | 3–4× slower | low-end machines |
 
+Hugepages (2 MB pages) are requested automatically; if privileges are
+insufficient, they fall back gracefully to regular pages.
+
 ## 🚀 Running
 
 ```bash
-./hiddenminer           # run with built-in settings
-./hiddenminer --console # verbose output (diagnostics)
+miner.exe                # Windows
+./miner                 # Linux
+miner.exe --console      # verbose output (diagnostics)
 ```
 
 ## 📊 Features
@@ -51,6 +55,7 @@ with no library dependencies.
 
 ## 📁 What's in the archive
 
-- `rxminer-builder-win.exe` / `rxminer-builder-linux` — Builder for Windows / Linux
+- `rxminer-builder-win.exe` — Builder for Windows
+- `rxminer-builder-linux` — Builder for Linux
 - `console.bat` — console launch (Windows)
 - `README.txt` — quick reference
